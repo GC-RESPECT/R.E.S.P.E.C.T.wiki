@@ -24,12 +24,12 @@ R.E.S.P.E.C.T gives awesome experience.
 
 - Yuk Su-rim
 
-  > Github : 
+  > Github : SurimYuk(https://github.com/SurimYuk)
   >
   > E-mail : re4851900@gmail.com
 
 - Lee Su-jeong
 
-  > Github : 
+  > Github : SuJeong2(https://github.com/SuJeong2)
   >
   > E-mail : sj971020@naver.com
