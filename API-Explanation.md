@@ -2,7 +2,7 @@
 
 This API requires Gear VR Framework. Please set up GVRFramework to project and then add this project.
 
-Or, reference Code usage page
+Or, reference [Sample Code](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/Sample-code#project-setup) page
 
 ### Add dependency
 
