@@ -1,1 +1,35 @@
-Welcome to the R.E.S.P.E.C.T wiki!
+# What is the R.E.S.P.E.C.T?
+
+Realistic, Experience, Sharing, Platform, Easily, Connected, Technology
+
+R.E.S.P.E.C.T gives awesome experience.
+
+# Contents
+
+[1. Project Overview](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/Project-Overview)
+
+[2. Installation Environment](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/Installation-Environment)
+
+[3. API Explanation](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/API-Explanation)
+
+[4. Sample Code](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/Sample-Code)
+
+# Member
+
+- Ye Chan-ho
+
+  > Github : YeCH94(https://github.com/YeCH94)
+  >
+  > E-mail : koreannet200@gmail.com
+
+- Yuk Su-rim
+
+  > Github : 
+  >
+  > E-mail : re4851900@gmail.com
+
+- Lee Su-jeong
+
+  > Github : 
+  >
+  > E-mail : sj971020@naver.com
