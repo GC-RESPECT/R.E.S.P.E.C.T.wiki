@@ -14,6 +14,8 @@ R.E.S.P.E.C.T gives awesome experience.
 
 [4. Sample Code](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/wiki/Sample-Code)
 
+[Presentation Documnet(PPT)](https://github.com/GC-RESPECT/R.E.S.P.E.C.T/blob/master/files/ppt/RESPECT_overview.pptx?raw=true "Project Presentation")
+
 # Member
 
 - Ye Chan-ho
